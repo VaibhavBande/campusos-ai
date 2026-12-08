@@ -1,26 +1,32 @@
-# CampusOS-AI
+🎓 CampusOS-AI
+Smart Campus Ecosystem & Operations Hub
+CampusOS-AI is an intelligent platform built to modernize campus operations by combining placement readiness, resource management, facility tracking, and student engagement into a single unified ecosystem.
 
-> Smart Campus Ecosystem & Operations Hub
+🚀 Vision
+To build a connected digital campus where students, faculty, and administrators can collaborate efficiently through AI-powered insights and smart campus services.
 
-CampusOS-AI is a unified platform designed to streamline campus operations, student growth, placement readiness, resource management, and campus engagement through a single intelligent ecosystem.
-
-## 🚀 Overview
-
-Modern campuses rely on multiple disconnected systems for placements, events, facilities, and resource management. CampusOS-AI brings these functions together into one centralized platform, making campus operations smarter, more efficient, and data-driven.
-
-## ✨ Features
-
-- 🎯 Placement Readiness Tracking
-- 📚 Skill Development Dashboard
-- 🏢 Smart Space & Resource Booking
-- 📅 Campus Events & Workshops
-- 🛠 Facility Issue Reporting
-- 🤖 AI-Powered Recommendations
-- 📊 Student Progress Analytics
-- 🎓 Career Growth Planning
-
-## 🏛 Smart Campus Modules
-
-### Placement Hub
-- Eligibility tracking
-- Company 
+✨ Key Features
+🎯 Placement Readiness
+Skill gap analysis
+Placement eligibility tracking
+Company drive matching
+Mock interview progress
+🏢 Smart Resource Management
+Study pod booking
+GPU/AI lab reservations
+Collaboration spaces
+Cloud learning environments
+📅 Campus Events
+Workshops
+Hackathons
+Tech talks
+Student activities
+🛠 Facility Operations
+Issue reporting
+Maintenance tracking
+Smart campus support
+🤖 AI-Powered Intelligence
+Personalized recommendations
+Career guidance
+Learning roadmaps
+Campus analytics
