@@ -1,157 +1,350 @@
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
+/* =========================
+   GENERAL RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-body{
-background:linear-gradient(135deg,#050816,#0f172a,#1e293b);
-font-family:Segoe UI,sans-serif;
-color:white;
-overflow-x:hidden;
-min-height:100vh;
+body {
+    background: linear-gradient(135deg, #050816, #0f172a, #1e293b);
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    overflow-x: hidden;
+    min-height: 100vh;
 }
 
-.navbar{
-background:rgba(255,255,255,0.05);
-backdrop-filter:blur(15px);
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(15px);
+    padding: 18px 30px;
 }
 
-.hero{
-padding:80px;
-display:flex;
-justify-content:space-between;
-align-items:center;
-min-height:85vh;
+.navbar-brand {
+    color: white !important;
+    font-size: 22px;
+    transition: 0.3s;
 }
 
-.hero-left{
-width:50%;
+.navbar-brand:hover {
+    color: #60a5fa !important;
 }
 
-.hero-left h1{
-font-size:5rem;
-font-weight:800;
-line-height:1.1;
+.nav-link {
+    color: white !important;
+    transition: 0.3s;
 }
 
-.hero-left p{
-color:#cbd5e1;
-font-size:1.2rem;
-margin-top:20px;
+.nav-link:hover {
+    color: #60a5fa !important;
 }
 
-.badge-campus{
-background:#1e293b;
-padding:8px 15px;
-border-radius:50px;
-display:inline-block;
-margin-bottom:20px;
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    padding: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 85vh;
+    gap: 40px;
 }
 
-.btn-primary-campus{
-background:linear-gradient(90deg,#3b82f6,#8b5cf6);
-border:none;
-padding:15px 30px;
-color:white;
-border-radius:10px;
-margin-right:10px;
-cursor:pointer;
+.hero-left {
+    width: 50%;
 }
 
-.btn-secondary-campus{
-background:transparent;
-border:1px solid white;
-padding:15px 30px;
-color:white;
-border-radius:10px;
-cursor:pointer;
+.hero-left h1 {
+    font-size: 5rem;
+    font-weight: 800;
+    line-height: 1.1;
 }
 
-.hero-buttons{
-margin-top:30px;
+.hero-left p {
+    color: #cbd5e1;
+    font-size: 1.2rem;
+    margin-top: 20px;
+    line-height: 1.7;
 }
 
-.campus-circle{
-width:400px;
-height:400px;
-border-radius:50%;
-border:8px solid rgba(255,255,255,0.1);
-position:relative;
-animation:rotate 20s linear infinite;
+.badge-campus {
+    background: #1e293b;
+    color: #7dd3fc;
+    padding: 8px 15px;
+    border-radius: 50px;
+    display: inline-block;
+    margin-bottom: 20px;
+    border: 1px solid #334155;
 }
 
-.center-circle{
-width:120px;
-height:120px;
-background:white;
-color:black;
-border-radius:50%;
-position:absolute;
-top:50%;
-left:50%;
-transform:translate(-50%,-50%);
-display:flex;
-align-items:center;
-justify-content:center;
-font-size:3rem;
+/* =========================
+   BUTTONS
+========================= */
+
+.btn-primary-campus {
+    background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+    border: 2px solid transparent;
+    padding: 15px 30px;
+    color: white;
+    border-radius: 10px;
+    margin-right: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
 }
 
-.orbit-card{
-position:absolute;
-background:#7dd3fc;
-padding:12px;
-border-radius:12px;
-color:#000;
-font-weight:600;
+.btn-primary-campus:hover {
+    background: linear-gradient(90deg, #2563eb, #7c3aed);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(59,130,246,0.4);
 }
 
-.card1{
-top:-20px;
-left:120px;
+.btn-secondary-campus {
+    background: transparent;
+    border: 1px solid white;
+    padding: 15px 30px;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: all 0.3s ease;
 }
 
-.card2{
-top:150px;
-right:-50px;
+.btn-secondary-campus:hover {
+    background: white;
+    color: #0f172a;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(255,255,255,0.2);
 }
 
-.card3{
-bottom:-20px;
-left:120px;
+.btn-primary-campus:active,
+.btn-secondary-campus:active {
+    transform: scale(0.96);
 }
 
-.card4{
-left:-50px;
-top:150px;
+.hero-buttons {
+    margin-top: 30px;
 }
 
-.stats{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:20px;
-padding:50px;
+/* =========================
+   CAMPUS CIRCLE
+========================= */
+
+.campus-circle {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    border: 8px solid rgba(255,255,255,0.1);
+    position: relative;
+    animation: rotate 20s linear infinite;
 }
 
-.stat-card{
-background:rgba(255,255,255,0.08);
-backdrop-filter:blur(10px);
-padding:30px;
-border-radius:20px;
-text-align:center;
+.center-circle {
+    width: 120px;
+    height: 120px;
+    background: white;
+    color: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
 }
 
-.stat-card h2{
-font-size:3rem;
-color:#60a5fa;
+/* =========================
+   ORBIT CARDS
+========================= */
+
+.orbit-card {
+    position: absolute;
+    background: #7dd3fc;
+    padding: 12px;
+    border-radius: 12px;
+    color: #000;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: 0.3s;
 }
 
-@keyframes rotate{
-from{
-transform:rotate(0deg);
+.orbit-card:hover {
+    background: #38bdf8;
+    box-shadow: 0 5px 20px rgba(56,189,248,0.4);
 }
-to{
-transform:rotate(360deg);
+
+.card1 {
+    top: -20px;
+    left: 120px;
 }
+
+.card2 {
+    top: 150px;
+    right: -50px;
+}
+
+.card3 {
+    bottom: -20px;
+    left: 120px;
+}
+
+.card4 {
+    left: -50px;
+    top: 150px;
+}
+
+/* =========================
+   STATISTICS SECTION
+========================= */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 50px;
+}
+
+.stat-card {
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,0.05);
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-8px);
+    background: rgba(255,255,255,0.12);
+    border-color: #60a5fa;
+    box-shadow: 0 10px 30px rgba(59,130,246,0.15);
+}
+
+.stat-card h2 {
+    font-size: 3rem;
+    color: #60a5fa;
+    font-weight: 800;
+}
+
+.stat-card p {
+    color: #cbd5e1;
+    margin-top: 10px;
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 992px) {
+
+    .hero {
+        padding: 50px 30px;
+        flex-direction: column;
+        text-align: center;
+        gap: 70px;
+    }
+
+    .hero-left {
+        width: 100%;
+    }
+
+    .hero-left h1 {
+        font-size: 3.5rem;
+    }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+
+    .hero {
+        padding: 40px 20px;
+    }
+
+    .hero-left h1 {
+        font-size: 2.7rem;
+    }
+
+    .hero-left p {
+        font-size: 1rem;
+    }
+
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .btn-primary-campus,
+    .btn-secondary-campus {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    .campus-circle {
+        width: 260px;
+        height: 260px;
+    }
+
+    .center-circle {
+        width: 85px;
+        height: 85px;
+        font-size: 2rem;
+    }
+
+    .orbit-card {
+        font-size: 11px;
+        padding: 8px;
+    }
+
+    .card1, .card3 {
+        left: 65px;
+    }
+
+    .card2 {
+        right: -45px;
+    }
+
+    .card4 {
+        left: -45px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+        padding: 25px;
+    }
+
+    .stat-card h2 {
+        font-size: 2.5rem;
+    }
 }
